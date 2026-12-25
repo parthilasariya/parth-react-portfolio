@@ -14,4 +14,6 @@ yarn build      # writes the finished site to _static/
 
 ## Deploying
 
-DigitalOcean serves the committed `_static` folder; it does not run a build. To publish a change, run `yarn build` and commit `_static` along with the source.
+DigitalOcean deploys `main` and runs its own build first, without development packages. Anything `yarn build` needs, such as TypeScript, must stay in `dependencies`. The site is served from `_static`.
+
+To publish a change, run `yarn build` and commit `_static` along with the source.
