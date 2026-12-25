@@ -14,6 +14,6 @@ yarn build      # writes the finished site to _static/
 
 ## Deploying
 
-DigitalOcean deploys `main` and runs its own build first, without development packages. Anything `yarn build` needs, such as TypeScript, must stay in `dependencies`. The site is served from `_static`.
+DigitalOcean deploys `main` automatically and serves the site from `_static`. It also installs Node and the packages first. Don't add an open-ended Node version such as `>=18` to `engines` in `package.json`: DigitalOcean picks the very newest release, which can fail to download.
 
 To publish a change, run `yarn build` and commit `_static` along with the source.
