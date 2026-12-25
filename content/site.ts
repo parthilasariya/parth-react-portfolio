@@ -10,7 +10,7 @@ export const site = {
   github: "https://github.com/parthilasariya",
 };
 
-export const email = "parthilasariya3@gmail.com";
+export const email = "parthilasariya@gmail.com";
 
 export type Ticket = {
   title: string;
